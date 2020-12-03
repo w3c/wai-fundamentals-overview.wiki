@@ -9,6 +9,6 @@ Specific goals of this page are to make clear that this course:
 
 ## Audience
 
-* people who would take the course (some or all of the course modules)
-* people who would assign/require others to take the course, e.g., managers, professors
+* people who would take the course themselves (some or all of the course modules)
+* people who would assign or require others to take the course, e.g., managers, professors
 * people who would encourage others to take the course
