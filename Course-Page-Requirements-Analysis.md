@@ -12,3 +12,7 @@ Specific goals of this page are to make clear that this course:
 * people who would take the course themselves (some or all of the course modules)
 * people who would assign or require others to take the course, e.g., managers, professors
 * people who would encourage others to take the course
+
+# Notes
+
+From this course, developers will have the knowledge to make simple web pages accessible. (Not be experts or do all advanced things.)
